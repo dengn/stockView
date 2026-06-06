@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="OmniFabric — a unified data fabric for modern applications." />
+  <title>OmniFabric</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./index.html">OmniFabric</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-outline" href="#contact">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>One fabric for all your data.</h1>
+        <p class="lead">
+          OmniFabric unifies storage, streaming, and analytics into a single,
+          elastic platform — so your team can build faster without stitching
+          together a dozen systems.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request a demo</a>
+          <a class="btn btn-ghost" href="#features">Explore features</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Why OmniFabric</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Unified</h3>
+            <p>Transactional, analytical, and streaming workloads on one engine.</p>
+          </article>
+          <article class="card">
+            <h3>Elastic</h3>
+            <p>Scale compute and storage independently, on demand.</p>
+          </article>
+          <article class="card">
+            <h3>Open</h3>
+            <p>Standard SQL and open formats — no lock-in.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><span>1</span> Connect your sources.</li>
+          <li><span>2</span> Define your models once.</li>
+          <li><span>3</span> Query everything, everywhere.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Get started</h2>
+        <p>Tell us about your use case and we'll be in touch.</p>
+        <form class="contact-form" onsubmit="return OmniFabric.handleContact(event)">
+          <input type="email" name="email" placeholder="you@company.com" required />
+          <button class="btn btn-primary" type="submit">Contact us</button>
+        </form>
+        <p id="form-msg" class="form-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> OmniFabric. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

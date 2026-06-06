@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies / build (if a toolchain is added later)
+node_modules/
+dist/
+.cache/
+
+# Logs
+*.log
